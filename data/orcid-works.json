@@ -191,9 +191,9 @@
       "journal": "Ships and Offshore Structures",
       "year": "2024",
       "month": 0,
-      "volume": null,
-      "issue": null,
-      "page": null,
+      "volume": "19",
+      "issue": "11",
+      "page": "1938-1951",
       "doi": "10.1080/17445302.2024.2317634",
       "type": "journal-article"
     },
@@ -209,9 +209,9 @@
       "journal": "Physics of Fluids",
       "year": "2024",
       "month": 0,
-      "volume": null,
-      "issue": null,
-      "page": null,
+      "volume": "36",
+      "issue": "6",
+      "page": "065129",
       "doi": "10.1063/5.0210244",
       "type": "journal-article"
     },
@@ -266,16 +266,16 @@
     {
       "title": "Resistance reduction optimization of an amphibious transport vehicle",
       "authors": [
-        "Bolong Liu",
-        "Xiaojun Xu",
-        "Dibo Pan"
+        "Liu B",
+        "Xu X",
+        "Pan D"
       ],
       "journal": "Ocean Engineering",
       "year": "2023",
       "month": 7,
-      "volume": null,
+      "volume": "280",
       "issue": null,
-      "page": null,
+      "page": "114854",
       "doi": "10.1016/j.oceaneng.2023.114854",
       "type": "journal-article"
     },
@@ -452,36 +452,36 @@
     {
       "title": "Research on sealing characteristics of annular power cylinder based on twin-rotor piston engine",
       "authors": [
-        "Dibo Pan",
-        "Haijun Xu",
-        "Bolong Liu",
-        "Congnan Yang"
+        "Pan D",
+        "Xu H",
+        "Liu B",
+        "Yang C"
       ],
       "journal": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
       "year": "2022",
       "month": 2,
-      "volume": null,
-      "issue": null,
-      "page": null,
+      "volume": "236",
+      "issue": "3",
+      "page": "1861-1876",
       "doi": "10.1177/09544062211021440",
       "type": "journal-article"
     },
     {
       "title": "Influence of Flanks on Resistance Performance of High-Speed Amphibious Vehicle",
       "authors": [
-        "Dibo Pan",
-        "Xiaojun Xu",
-        "Bolong Liu"
+        "Pan D",
+        "Xu X",
+        "Liu B"
       ],
       "journal": "Journal of Marine Science and Engineering",
       "year": "2021",
       "month": 11,
-      "volume": null,
-      "issue": null,
-      "page": null,
+      "volume": "9",
+      "issue": "11",
+      "page": "1260",
       "doi": "10.3390/jmse9111260",
       "type": "journal-article"
     }
   ],
-  "synchronised_at": "2026-11-09T09:56:39Z"
+  "synchronised_at": "2026-11-16T09:55:09Z"
 }
