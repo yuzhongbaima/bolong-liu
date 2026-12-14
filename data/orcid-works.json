@@ -250,50 +250,50 @@
     {
       "title": "Numerical analysis on hydrodynamic performance and hydrofoil optimization for amphibious vehicles",
       "authors": [
-        "Pan D",
-        "Xu X",
-        "Liu B"
+        "Dibo Pan",
+        "Xiaojun Xu",
+        "Bolong Liu"
       ],
       "journal": "Physics of Fluids",
       "year": "2023",
       "month": 8,
-      "volume": "35",
-      "issue": "8",
-      "page": "083330",
+      "volume": null,
+      "issue": null,
+      "page": null,
       "doi": "10.1063/5.0159980",
       "type": "journal-article"
     },
     {
       "title": "Resistance reduction optimization of an amphibious transport vehicle",
       "authors": [
-        "Liu B",
-        "Xu X",
-        "Pan D"
+        "Bolong Liu",
+        "Xiaojun Xu",
+        "Dibo Pan"
       ],
       "journal": "Ocean Engineering",
       "year": "2023",
       "month": 7,
-      "volume": "280",
+      "volume": null,
       "issue": null,
-      "page": "114854",
+      "page": null,
       "doi": "10.1016/j.oceaneng.2023.114854",
       "type": "journal-article"
     },
     {
       "title": "Drag reduction design and research of high-speed amphibious vehicle’s deformable track wheels",
       "authors": [
-        "Liu B",
-        "Xu X",
-        "Pan D",
-        "Feng Y",
-        "Lu S"
+        "Bolong Liu",
+        "Xiaojun Xu",
+        "Dibo Pan",
+        "Yikun Feng",
+        "Shengyang Lu"
       ],
       "journal": "Ships and Offshore Structures",
       "year": "2023",
       "month": 7,
-      "volume": "18",
-      "issue": "7",
-      "page": "970-979",
+      "volume": null,
+      "issue": null,
+      "page": null,
       "doi": "10.1080/17445302.2022.2093032",
       "type": "journal-article"
     },
@@ -318,51 +318,51 @@
     {
       "title": "Influence of towing position on hydrodynamic characteristics of an Amphibious Tractor",
       "authors": [
-        "Xu X",
-        "Liu B",
-        "Pan D",
-        "Xu H"
+        "Xiaojun Xu",
+        "Bolong Liu",
+        "Dibo Pan",
+        "Haijun Xu"
       ],
       "journal": "Ocean Engineering",
       "year": "2023",
       "month": 3,
-      "volume": "272",
+      "volume": null,
       "issue": null,
-      "page": "113932",
+      "page": null,
       "doi": "10.1016/j.oceaneng.2023.113932",
       "type": "journal-article"
     },
     {
       "title": "Research on shipping energy-saving technology: Hydrofoil amphibious vehicle driven by waterjet propulsion",
       "authors": [
-        "Liu B",
-        "Xu X",
-        "Pan D",
-        "Wang X"
+        "Bolong Liu",
+        "Xiaojun Xu",
+        "Dibo Pan",
+        "Xiaocong Wang"
       ],
       "journal": "Journal of Cleaner Production",
       "year": "2023",
       "month": 1,
-      "volume": "382",
+      "volume": null,
       "issue": null,
-      "page": "135257",
+      "page": null,
       "doi": "10.1016/j.jclepro.2022.135257",
       "type": "journal-article"
     },
     {
       "title": "Hydrodynamic performance in wave condition of autonomous amphibious robots",
       "authors": [
-        "Cai T",
-        "Pan D",
-        "Xu X",
-        "Liu B"
+        "Tong Cai",
+        "Dibo Pan",
+        "Xiaojun Xu",
+        "Bolong Liu"
       ],
       "journal": "Journal of Physics: Conference Series",
       "year": "2023",
       "month": 1,
-      "volume": "2419",
-      "issue": "1",
-      "page": "012084",
+      "volume": null,
+      "issue": null,
+      "page": null,
       "doi": "10.1088/1742-6596/2419/1/012084",
       "type": "conference-paper"
     },
@@ -384,19 +384,19 @@
       "type": "journal-article"
     },
     {
-      "title": "Sailing resistance reduction and speed raising for amphibious vehicles using novel configuration",
+      "title": "Sailing resistance reduction and speed raising for amphibious vehicles using novel configuration,基于构型创新的水陆两栖无人平台减阻增速技术",
       "authors": [
-        "XU H",
-        "XU X",
-        "XU L",
-        "LIU B"
+        "Xu H",
+        "Xu X",
+        "Xu L",
+        "Liu B"
       ],
-      "journal": "SCIENTIA SINICA Technologica",
+      "journal": "Zhongguo Kexue Jishu Kexue/Scientia Sinica Technologica",
       "year": "2023",
       "month": 0,
-      "volume": "53",
-      "issue": "8",
-      "page": "1272-1283",
+      "volume": null,
+      "issue": null,
+      "page": null,
       "doi": "10.1360/sst-2023-0049",
       "type": "journal-article"
     },
@@ -420,49 +420,49 @@
     {
       "title": "Frog Plunge-diving of Deformable Amphibious Robot",
       "authors": [
-        "Liu B",
-        "Xu X",
-        "Pan D"
+        "Bolong Liu",
+        "Xiaojun Xu",
+        "Dibo Pan"
       ],
       "journal": "2022 IEEE International Conference on Robotics and Biomimetics (ROBIO)",
       "year": "2022",
       "month": 12,
-      "volume": "40",
+      "volume": null,
       "issue": null,
-      "page": "2342-2347",
+      "page": null,
       "doi": "10.1109/robio55434.2022.10011922",
       "type": "conference-paper"
     },
     {
       "title": "Drag reduction configuration analysis of the grooves on amphibious vehicles walking mechanism",
       "authors": [
-        "Liu B",
-        "Xu X",
-        "Pan D"
+        "Bolong Liu",
+        "Xiaojun Xu",
+        "Dibo Pan"
       ],
       "journal": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
       "year": "2022",
       "month": 6,
-      "volume": "236",
-      "issue": "11",
-      "page": "5994-6006",
+      "volume": null,
+      "issue": null,
+      "page": null,
       "doi": "10.1177/09544062211065380",
       "type": "journal-article"
     },
     {
       "title": "Research on sealing characteristics of annular power cylinder based on twin-rotor piston engine",
       "authors": [
-        "Pan D",
-        "Xu H",
-        "Liu B",
-        "Yang C"
+        "Dibo Pan",
+        "Haijun Xu",
+        "Bolong Liu",
+        "Congnan Yang"
       ],
       "journal": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
       "year": "2022",
       "month": 2,
-      "volume": "236",
-      "issue": "3",
-      "page": "1861-1876",
+      "volume": null,
+      "issue": null,
+      "page": null,
       "doi": "10.1177/09544062211021440",
       "type": "journal-article"
     },
@@ -483,5 +483,5 @@
       "type": "journal-article"
     }
   ],
-  "synchronised_at": "2026-11-16T09:55:09Z"
+  "synchronised_at": "2026-12-14T17:42:42Z"
 }
