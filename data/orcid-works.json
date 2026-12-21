@@ -250,32 +250,32 @@
     {
       "title": "Numerical analysis on hydrodynamic performance and hydrofoil optimization for amphibious vehicles",
       "authors": [
-        "Dibo Pan",
-        "Xiaojun Xu",
-        "Bolong Liu"
+        "Pan D",
+        "Xu X",
+        "Liu B"
       ],
       "journal": "Physics of Fluids",
       "year": "2023",
       "month": 8,
-      "volume": null,
-      "issue": null,
-      "page": null,
+      "volume": "35",
+      "issue": "8",
+      "page": "083330",
       "doi": "10.1063/5.0159980",
       "type": "journal-article"
     },
     {
       "title": "Resistance reduction optimization of an amphibious transport vehicle",
       "authors": [
-        "Bolong Liu",
-        "Xiaojun Xu",
-        "Dibo Pan"
+        "Liu B",
+        "Xu X",
+        "Pan D"
       ],
       "journal": "Ocean Engineering",
       "year": "2023",
       "month": 7,
-      "volume": null,
+      "volume": "280",
       "issue": null,
-      "page": null,
+      "page": "114854",
       "doi": "10.1016/j.oceaneng.2023.114854",
       "type": "journal-article"
     },
@@ -300,35 +300,35 @@
     {
       "title": "A review on drag reduction technology: Focusing on amphibious vehicles",
       "authors": [
-        "Pan D",
-        "Xu X",
-        "Liu B",
-        "Xu H",
-        "Wang X"
+        "Dibo Pan",
+        "Xiaojun Xu",
+        "Bolong Liu",
+        "Haijun Xu",
+        "Xiaocong Wang"
       ],
       "journal": "Ocean Engineering",
       "year": "2023",
       "month": 7,
-      "volume": "280",
+      "volume": null,
       "issue": null,
-      "page": "114618",
+      "page": null,
       "doi": "10.1016/j.oceaneng.2023.114618",
       "type": "journal-article"
     },
     {
       "title": "Influence of towing position on hydrodynamic characteristics of an Amphibious Tractor",
       "authors": [
-        "Xiaojun Xu",
-        "Bolong Liu",
-        "Dibo Pan",
-        "Haijun Xu"
+        "Xu X",
+        "Liu B",
+        "Pan D",
+        "Xu H"
       ],
       "journal": "Ocean Engineering",
       "year": "2023",
       "month": 3,
-      "volume": null,
+      "volume": "272",
       "issue": null,
-      "page": null,
+      "page": "113932",
       "doi": "10.1016/j.oceaneng.2023.113932",
       "type": "journal-article"
     },
@@ -352,17 +352,17 @@
     {
       "title": "Hydrodynamic performance in wave condition of autonomous amphibious robots",
       "authors": [
-        "Tong Cai",
-        "Dibo Pan",
-        "Xiaojun Xu",
-        "Bolong Liu"
+        "Cai T",
+        "Pan D",
+        "Xu X",
+        "Liu B"
       ],
       "journal": "Journal of Physics: Conference Series",
       "year": "2023",
       "month": 1,
-      "volume": null,
-      "issue": null,
-      "page": null,
+      "volume": "2419",
+      "issue": "1",
+      "page": "012084",
       "doi": "10.1088/1742-6596/2419/1/012084",
       "type": "conference-paper"
     },
@@ -420,32 +420,32 @@
     {
       "title": "Frog Plunge-diving of Deformable Amphibious Robot",
       "authors": [
-        "Bolong Liu",
-        "Xiaojun Xu",
-        "Dibo Pan"
+        "Liu B",
+        "Xu X",
+        "Pan D"
       ],
       "journal": "2022 IEEE International Conference on Robotics and Biomimetics (ROBIO)",
       "year": "2022",
       "month": 12,
-      "volume": null,
+      "volume": "40",
       "issue": null,
-      "page": null,
+      "page": "2342-2347",
       "doi": "10.1109/robio55434.2022.10011922",
       "type": "conference-paper"
     },
     {
       "title": "Drag reduction configuration analysis of the grooves on amphibious vehicles walking mechanism",
       "authors": [
-        "Bolong Liu",
-        "Xiaojun Xu",
-        "Dibo Pan"
+        "Liu B",
+        "Xu X",
+        "Pan D"
       ],
       "journal": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
       "year": "2022",
       "month": 6,
-      "volume": null,
-      "issue": null,
-      "page": null,
+      "volume": "236",
+      "issue": "11",
+      "page": "5994-6006",
       "doi": "10.1177/09544062211065380",
       "type": "journal-article"
     },
@@ -469,19 +469,19 @@
     {
       "title": "Influence of Flanks on Resistance Performance of High-Speed Amphibious Vehicle",
       "authors": [
-        "Pan D",
-        "Xu X",
-        "Liu B"
+        "Dibo Pan",
+        "Xiaojun Xu",
+        "Bolong Liu"
       ],
       "journal": "Journal of Marine Science and Engineering",
       "year": "2021",
       "month": 11,
-      "volume": "9",
-      "issue": "11",
-      "page": "1260",
+      "volume": null,
+      "issue": null,
+      "page": null,
       "doi": "10.3390/jmse9111260",
       "type": "journal-article"
     }
   ],
-  "synchronised_at": "2026-12-14T17:42:42Z"
+  "synchronised_at": "2026-12-21T09:13:39Z"
 }
